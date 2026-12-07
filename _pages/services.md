@@ -10,6 +10,7 @@ author_profile: true
   * [Robot Learning](https://www.elspub.com/journals/robot-learning/home), Young Editorial Board, 2025-Present.
 
 * Conference Committee Member / Editorial Board 
+  * IEEE International Conference on Robotics and Automation (ICRA), Associate Editor, 2027.
   * Robotics: Science and Systems (RSS), Area Chair, 2027.
   * IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Associate Editor, 2026.
   * IEEE International Conference on Robotics and Biomimetics (ROBIO), Associate Editor, 2025.
