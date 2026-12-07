@@ -10,6 +10,7 @@ author_profile: true
   * [Robot Learning](https://www.elspub.com/journals/robot-learning/home), Young Editorial Board, 2025-Present.
 
 * Conference Committee Member / Editorial Board 
+  * Robotics: Science and Systems (RSS), Area Chair, 2027.
   * IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Associate Editor, 2026.
   * IEEE International Conference on Robotics and Biomimetics (ROBIO), Associate Editor, 2025.
   * IEEE International Conference on Robot and Human Interactive Communication (RO-MAN), Associate Editor, 2024, 2025.
@@ -28,5 +29,6 @@ author_profile: true
   * Robotics and Computer-Integrated Manufacturing (RCIM)
   * IEEE International Conference on Robotics and Automation (ICRA)
   * IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+  * Robotics: Science and Systems (RSS)
   * IEEE International Conference on Automation Science and Engineering (CASE)
   * IEEE International Conference on Robotics and Biomimetics (ROBIO)

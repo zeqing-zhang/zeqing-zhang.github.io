@@ -22,6 +22,8 @@ I previously interned at the Robotics and Autonomous Driving Lab (RAL) at [Baidu
 
 I currently serve as the Associate Editor for IEEE Robotics and Automation Letters (RA-L), IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026 and IEEE International Conference on Robotics and Automation (ICRA) 2027.
 
+I serve as an Area Chair for Robotics: Science and Systems (RSS) 2027 and have previously served as a reviewer for RSS.
+
 ---
 
 <!-- <a href="https://info.flagcounter.com/6i5f"><img src="https://s01.flagcounter.com/count/6i5f/bg_FFFFFF/txt_000000/border_CCCCCC/columns_4/maxflags_8/viewers_3/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a> -->
