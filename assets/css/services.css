@@ -1,0 +1,117 @@
+/* Services page only: borderless, aligned service records. */
+.services {
+  font-size: 0.92em;
+  line-height: 1.55;
+}
+.services .service-group {
+  margin: 0 0 1.9em;
+}
+.services .service-group h2 {
+  margin: 0 0 0.6em;
+  padding: 0;
+  border: 0;
+  font-size: 1.15em;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.services .service-table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-family: inherit;
+  font-size: 1em;
+  line-height: inherit;
+}
+.services .service-table,
+.services .service-table thead,
+.services .service-table tbody,
+.services .service-table tr,
+.services .service-table th,
+.services .service-table td {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.services .service-year-col {
+  width: 7.5em;
+}
+.services .service-role-col {
+  width: 15em;
+}
+.services .service-table td {
+  padding: 0.36em 1em 0.36em 0;
+  vertical-align: top;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+.services .service-table td:last-child {
+  padding-right: 0;
+}
+.services .service-table .service-year {
+  color: #6b7075;
+  font-size: 0.88em;
+  white-space: nowrap;
+  padding-top: 0.5em;
+}
+.services .service-role strong,
+.services .service-reviewing strong {
+  font-weight: 600;
+}
+.services abbr[title] {
+  border: 0;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: help;
+}
+.services .service-reviewing p {
+  margin: 0 0 0.5em;
+}
+.services .service-reviewing strong {
+  display: inline-block;
+  margin-right: 0.35em;
+}
+.services .services-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .services .service-table,
+  .services .service-table tbody {
+    display: block;
+    width: 100%;
+  }
+  .services .service-table colgroup {
+    display: none;
+  }
+  .services .service-table tr {
+    display: grid;
+    grid-template-columns: 6.8em minmax(0, 1fr);
+    column-gap: 0.6em;
+    padding: 0.45em 0;
+  }
+  .services .service-table td {
+    display: block;
+    padding: 0;
+    min-width: 0;
+  }
+  .services .service-table .service-year {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    padding-top: 0.12em;
+  }
+  .services .service-role,
+  .services .service-venue {
+    grid-column: 2;
+  }
+  .services .service-venue {
+    margin-top: 0.12em;
+  }
+}
