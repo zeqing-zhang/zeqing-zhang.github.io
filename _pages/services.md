@@ -12,6 +12,7 @@ author_profile: true
 * Conference Committee Member / Editorial Board 
   * IEEE International Conference on Robotics and Automation (ICRA), Associate Editor, 2027.
   * Robotics: Science and Systems (RSS), Area Chair, 2027.
+  * International Conference on Embodied Human-Robot Intelligence (EHRI), Program Chair & Session Chair, 2026.
   * IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Associate Editor, 2026.
   * IEEE International Conference on Robotics and Biomimetics (ROBIO), Associate Editor, 2025.
   * IEEE International Conference on Robot and Human Interactive Communication (RO-MAN), Associate Editor, 2024, 2025.
