@@ -59,7 +59,7 @@ service_layout: true
         <td class="service-venue"><abbr title="IEEE International Conference on Robotics and Biomimetics">IEEE ROBIO</abbr></td>
       </tr>
       <tr>
-        <td class="service-year">2024–2025</td>
+        <td class="service-year">2024,2025</td>
         <td class="service-role"><strong>Associate Editor</strong></td>
         <td class="service-venue"><abbr title="IEEE International Conference on Robot and Human Interactive Communication">IEEE RO-MAN</abbr></td>
       </tr>
