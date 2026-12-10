@@ -80,7 +80,7 @@ service_layout: true
       </tr>
       <tr>
         <td class="service-year">2025</td>
-        <td class="service-role"><strong>Organizer &amp; Chair</strong></td>
+        <td class="service-role"><strong>Initiator &amp; Organizer &amp; Chair</strong></td>
         <td class="service-venue"><a href="https://www.rsj.or.jp/en/event/international/iros.html"><abbr title="IEEE/RSJ International Conference on Intelligent Robots and Systems">IROS</abbr></a> · <a href="https://cim-workshop.github.io/">CIM workshop</a></td>
       </tr>
       <tr>
