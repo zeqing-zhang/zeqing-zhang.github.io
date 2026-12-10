@@ -65,6 +65,9 @@
   white-space: nowrap;
   cursor: help;
 }
+.services a abbr[title] {
+  cursor: pointer;
+}
 .services .service-reviewing p {
   margin: 0 0 0.5em;
 }

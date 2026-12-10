@@ -36,32 +36,32 @@ service_layout: true
       <tr>
         <td class="service-year">2027</td>
         <td class="service-role"><strong>Associate Editor</strong></td>
-        <td class="service-venue"><abbr title="IEEE International Conference on Robotics and Automation">IEEE ICRA</abbr></td>
+        <td class="service-venue"><a href="https://2027.ieee-icra.org/"><abbr title="IEEE International Conference on Robotics and Automation">IEEE ICRA</abbr></a></td>
       </tr>
       <tr>
         <td class="service-year">2027</td>
         <td class="service-role"><strong>Area Chair</strong></td>
-        <td class="service-venue"><abbr title="Robotics: Science and Systems">RSS</abbr></td>
+        <td class="service-venue"><a href="https://roboticsconference.org/"><abbr title="Robotics: Science and Systems">RSS</abbr></a></td>
       </tr>
       <tr>
         <td class="service-year">2026</td>
         <td class="service-role"><strong>Program Chair &amp; Session Chair</strong></td>
-        <td class="service-venue"><abbr title="International Conference on Embodied Human-Robot Intelligence">EHRI</abbr></td>
+        <td class="service-venue"><a href="https://www.icehri.org/"><abbr title="International Conference on Embodied Human-Robot Intelligence">EHRI</abbr></a></td>
       </tr>
       <tr>
         <td class="service-year">2026</td>
         <td class="service-role"><strong>Associate Editor</strong></td>
-        <td class="service-venue"><abbr title="IEEE/RSJ International Conference on Intelligent Robots and Systems">IEEE/RSJ IROS</abbr></td>
+        <td class="service-venue"><a href="https://2026.ieee-iros.org/"><abbr title="IEEE/RSJ International Conference on Intelligent Robots and Systems">IEEE/RSJ IROS</abbr></a></td>
       </tr>
       <tr>
         <td class="service-year">2025</td>
         <td class="service-role"><strong>Associate Editor</strong></td>
-        <td class="service-venue"><abbr title="IEEE International Conference on Robotics and Biomimetics">IEEE ROBIO</abbr></td>
+        <td class="service-venue"><a href="https://www.ieee-ras.org/event/2025-ieee-international-conference-on-robotics-and-biomimetics-robio-66223/"><abbr title="IEEE International Conference on Robotics and Biomimetics">IEEE ROBIO</abbr></a></td>
       </tr>
       <tr>
         <td class="service-year">2024,2025</td>
         <td class="service-role"><strong>Associate Editor</strong></td>
-        <td class="service-venue"><abbr title="IEEE International Conference on Robot and Human Interactive Communication">IEEE RO-MAN</abbr></td>
+        <td class="service-venue"><a href="https://www.rsj.or.jp/en/event/international/roman.html"><abbr title="IEEE International Conference on Robot and Human Interactive Communication">IEEE RO-MAN</abbr></a></td>
       </tr>
     </tbody>
   </table>
@@ -76,17 +76,17 @@ service_layout: true
       <tr>
         <td class="service-year">2026</td>
         <td class="service-role"><strong>Session Chair</strong></td>
-        <td class="service-venue"><abbr title="20th IEEE International Conference on Control &amp; Automation">ICCA</abbr> · Special session</td>
+        <td class="service-venue"><a href="https://www.ieeecss.org/event/20th-ieee-international-conference-control-automation"><abbr title="20th IEEE International Conference on Control &amp; Automation">ICCA</abbr></a> · Special session</td>
       </tr>
       <tr>
         <td class="service-year">2025</td>
         <td class="service-role"><strong>Organizer &amp; Chair</strong></td>
-        <td class="service-venue"><abbr title="IEEE/RSJ International Conference on Intelligent Robots and Systems">IROS</abbr> · <a href="https://cim-workshop.github.io/">CIM workshop</a></td>
+        <td class="service-venue"><a href="https://www.rsj.or.jp/en/event/international/iros.html"><abbr title="IEEE/RSJ International Conference on Intelligent Robots and Systems">IROS</abbr></a> · <a href="https://cim-workshop.github.io/">CIM workshop</a></td>
       </tr>
       <tr>
         <td class="service-year">2024</td>
         <td class="service-role"><strong>Session Chair</strong></td>
-        <td class="service-venue"><abbr title="IEEE International Conference on Robotics and Biomimetics">ROBIO</abbr> · <a href="https://ieee-robio.org/2024/program-overview/">Automation I</a></td>
+        <td class="service-venue"><a href="https://ieee-robio.org/2024/"><abbr title="IEEE International Conference on Robotics and Biomimetics">ROBIO</abbr></a> · <a href="https://ieee-robio.org/2024/program-overview/">Automation I</a></td>
       </tr>
     </tbody>
   </table>
@@ -95,6 +95,6 @@ service_layout: true
 <section class="service-group service-reviewing" aria-labelledby="reviewing">
   <h2 id="reviewing">Reviewing</h2>
   <p><strong>Journals:</strong> <abbr title="IEEE Transactions on Robotics">IEEE TRO</abbr> · <abbr title="IEEE Robotics and Automation Letters">IEEE RA-L</abbr> · <abbr title="IEEE Transactions on Automation Science and Engineering">IEEE TASE</abbr> · <abbr title="IEEE Transactions on Mobile Computing">IEEE TMC</abbr> · <abbr title="Robotics and Computer-Integrated Manufacturing">RCIM</abbr> · <abbr title="Mechanism and Machine Theory">MMT</abbr></p>
-  <p><strong>Conferences:</strong> <abbr title="IEEE International Conference on Robotics and Automation">ICRA</abbr> · <abbr title="IEEE/RSJ International Conference on Intelligent Robots and Systems">IROS</abbr> · <abbr title="Robotics: Science and Systems">RSS</abbr> · <abbr title="IEEE International Conference on Automation Science and Engineering">CASE</abbr> · <abbr title="IEEE International Conference on Robotics and Biomimetics">ROBIO</abbr></p>
+  <p><strong>Conferences:</strong> <a href="https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/"><abbr title="IEEE International Conference on Robotics and Automation">ICRA</abbr></a> · <a href="https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/"><abbr title="IEEE/RSJ International Conference on Intelligent Robots and Systems">IROS</abbr></a> · <a href="https://roboticsconference.org/"><abbr title="Robotics: Science and Systems">RSS</abbr></a> · <a href="https://www.ieee-ras.org/conferences-workshops/fully-sponsored/case/"><abbr title="IEEE International Conference on Automation Science and Engineering">CASE</abbr></a> · <a href="https://www.ieee-ras.org/event/2025-ieee-international-conference-on-robotics-and-biomimetics-robio-66223/"><abbr title="IEEE International Conference on Robotics and Biomimetics">ROBIO</abbr></a></p>
 </section>
 </div>
