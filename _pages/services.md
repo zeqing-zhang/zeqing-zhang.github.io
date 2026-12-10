@@ -94,7 +94,7 @@ service_layout: true
 
 <section class="service-group service-reviewing" aria-labelledby="reviewing">
   <h2 id="reviewing">Reviewing</h2>
-  <p><strong>Journals:</strong> <abbr title="IEEE Transactions on Robotics">IEEE TRO</abbr> · <abbr title="IEEE Robotics and Automation Letters">IEEE RA-L</abbr> · <abbr title="IEEE Transactions on Automation Science and Engineering">IEEE TASE</abbr> · <abbr title="IEEE Transactions on Mobile Computing">IEEE TMC</abbr> · <abbr title="Robotics and Computer-Integrated Manufacturing">RCIM</abbr></p>
+  <p><strong>Journals:</strong> <abbr title="IEEE Transactions on Robotics">IEEE TRO</abbr> · <abbr title="IEEE Robotics and Automation Letters">IEEE RA-L</abbr> · <abbr title="IEEE Transactions on Automation Science and Engineering">IEEE TASE</abbr> · <abbr title="IEEE Transactions on Mobile Computing">IEEE TMC</abbr> · <abbr title="Robotics and Computer-Integrated Manufacturing">RCIM</abbr> · <abbr title="Mechanism and Machine Theory">MMT</abbr></p>
   <p><strong>Conferences:</strong> <abbr title="IEEE International Conference on Robotics and Automation">ICRA</abbr> · <abbr title="IEEE/RSJ International Conference on Intelligent Robots and Systems">IROS</abbr> · <abbr title="Robotics: Science and Systems">RSS</abbr> · <abbr title="IEEE International Conference on Automation Science and Engineering">CASE</abbr> · <abbr title="IEEE International Conference on Robotics and Biomimetics">ROBIO</abbr></p>
 </section>
 </div>
